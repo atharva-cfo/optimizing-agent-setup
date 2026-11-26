@@ -1,0 +1,8 @@
+{
+  "name": "optimizing-agent-setup",
+  "description": "Audit and rework how a coding agent works in a project: slim instructions, skills for repeated workflows, scripts and hooks for mechanical rules, evals from real failures, measured before and after.",
+  "version": "1.0.0",
+  "author": { "name": "atharva-cfo" },
+  "license": "MIT",
+  "keywords": ["skills", "claude-code", "codex", "evals", "context", "agent-setup"]
+}

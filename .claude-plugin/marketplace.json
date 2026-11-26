@@ -1,0 +1,12 @@
+{
+  "name": "optimizing-agent-setup",
+  "owner": { "name": "atharva-cfo" },
+  "plugins": [
+    {
+      "name": "optimizing-agent-setup",
+      "source": "./",
+      "description": "Audit and rework how a coding agent works in a project, using the practices from Uber's agent-skills work.",
+      "version": "1.0.0"
+    }
+  ]
+}
